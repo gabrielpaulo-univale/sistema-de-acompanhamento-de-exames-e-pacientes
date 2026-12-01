@@ -1,0 +1,38 @@
+# Dependências e build
+node_modules/
+dist/
+
+# Segredos e configurações locais
+.env
+.env.*
+!/backend/.env.example
+!/frontend/.env.example
+.npmrc
+.netrc
+_netrc
+.aws/
+.ssh/
+.codex/
+.agents/
+*.key
+*.pem
+*.p12
+*.pfx
+docs/infra/
+
+# Arquivos locais de pacientes e cópias do banco
+uploads/
+backups/
+*.pdf
+*.dump
+*.sql.gz
+*.bak
+
+# Sistema / Google Drive
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Logs
+npm-debug.log*
+*.log
