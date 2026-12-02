@@ -14,3 +14,4 @@
 | 2026-12-01 | O PDF é enviado em corpo binário, gravado no MySQL e baixado como anexo pela rota autenticada gravada em `url`. Só o administrador escreve. A lista e o download verificam o titular para usuários comuns. | R-019 |
 | 2026-12-01 | O desenvolvimento funcional do trabalho está concluído para uso local. O autor fará o versionamento e o envio ao GitHub. A hospedagem foi adiada. O backend fixa a versão corrigida do parser JSON e aceita corpos JSON sem compressão. | R-022 |
 | 2026-12-01 | O repositório da avaliação mantém os módulos ativos, as migrações 005 e 006 e o crédito ao projeto de referência. | R-023 |
+| 2026-12-02 | A identidade visual usa verde-azulado nos temas claro e escuro, com as cores semânticas mantidas nas mensagens e nos status de exames. | R-024 |

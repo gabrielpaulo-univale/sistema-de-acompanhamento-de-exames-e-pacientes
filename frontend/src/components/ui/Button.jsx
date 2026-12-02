@@ -5,7 +5,7 @@ const variantes = {
   primaria: "bg-primaria text-primaria-contraste hover:bg-primaria-hover shadow-cartao",
   secundaria: "bg-superficie text-texto border border-borda hover:bg-superficie-2 shadow-cartao",
   fantasma: "text-texto-suave hover:bg-superficie-2 hover:text-texto",
-  perigo: "bg-perigo text-white hover:opacity-90 shadow-cartao",
+  perigo: "bg-perigo-fundo text-perigo-contraste hover:bg-perigo-hover shadow-cartao",
   "perigo-fantasma": "text-perigo hover:bg-perigo-suave"
 };
 

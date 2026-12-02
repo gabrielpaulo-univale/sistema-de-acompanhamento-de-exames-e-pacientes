@@ -20,6 +20,7 @@ o que ficou pendente e o que precisa de ação do dono.
 | [R-021](R-021_2026-12-01_cursor-e-validacao-dos-anexos.md) | 2026-12-01 | Avaliação 5 | Cursor do seletor de PDF e validação local | — |
 | [R-022](R-022_2026-12-01_ajustes-finais.md) | 2026-12-01 | Ajustes finais | Segurança, documentação e preparação do código | — |
 | [R-023](R-023_2026-12-01_limpeza-final.md) | 2026-12-01 | Ajustes finais | Limpeza do material herdado | — |
+| [R-024](R-024_2026-12-02_paleta-verde-azulada.md) | 2026-12-02 | Ajuste visual | Paleta verde-azulada nos temas claro e escuro | — |
 
 ## Modelo
 

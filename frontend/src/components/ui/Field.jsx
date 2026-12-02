@@ -3,10 +3,10 @@ import { cn } from "@/lib/cn";
 
 // Classes comuns a Input, Select e Textarea.
 const baseCampo =
-  "w-full rounded-lg border border-borda bg-superficie px-3 text-[15px] text-texto placeholder:text-texto-suave " +
-  "transition-colors focus:border-primaria focus:outline-none focus:ring-3 focus:ring-primaria-suave " +
+  "w-full rounded-lg border border-borda-campo bg-superficie px-3 text-[15px] text-texto placeholder:text-texto-suave " +
+  "transition-colors focus:border-primaria focus:outline-none focus:ring-3 focus:ring-primaria-suave focus-visible:ring-primaria " +
   "disabled:opacity-60";
-const invalidoCampo = "border-perigo focus:border-perigo focus:ring-perigo-suave";
+const invalidoCampo = "border-perigo focus:border-perigo focus:ring-perigo-suave focus-visible:ring-perigo";
 
 export function Input({ invalido, className, ...props }) {
   return <input className={cn(baseCampo, "h-10", invalido && invalidoCampo, className)} {...props} />;
