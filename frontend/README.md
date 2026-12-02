@@ -21,3 +21,5 @@ src/
 O Vite atende em `http://localhost:5173` por padrão. O cliente usa `http://localhost:3000/api` como API padrão. Para outra URL, use `VITE_API_URL` em `.env.local`.
 
 As consultas e mutações passam pelos hooks de cada funcionalidade e pelo cliente em `src/lib/api.js`. A interface usa rotas protegidas por sessão e perfil. As permissões também são verificadas pela API. [Fluxo de acesso](../docs/modulos/acesso-exames.md)
+
+O build do Railway usa `VITE_API_URL=/api`. O Express serve a interface compilada e entrega o HTML principal quando uma página é aberta por URL direta. [Guia de publicação no Railway](../docs/railway.md)

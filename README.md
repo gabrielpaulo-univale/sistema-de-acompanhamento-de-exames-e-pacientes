@@ -18,7 +18,7 @@ Trabalho individual desenvolvido a partir do tema e do esquema de banco atribuí
 | Backend | Node.js, Express 4, Zod, JWT e bcrypt. Valida dados, sessão e permissões e aplica as regras de negócio. |
 | Banco | MySQL com `mysql2` e consultas parametrizadas. Persiste contas, perfis, sessões, pacientes, tipos, exames e PDFs. |
 
-O frontend consome a API REST sob `/api`. O backend organiza cada módulo em rotas, controlador, serviço e repositório. O token de acesso fica em memória no navegador. A renovação usa um cookie `HttpOnly`, e a API verifica a sessão e as permissões nas rotas protegidas.
+O frontend consome a API REST sob `/api`. O backend organiza cada módulo em rotas, controlador, serviço e repositório. O token de acesso fica em memória no navegador. A renovação usa um cookie `HttpOnly`, e a API verifica a sessão e as permissões nas rotas protegidas. No Railway, o Express serve o React compilado e a API no mesmo domínio.
 
 ## Estrutura
 
@@ -27,6 +27,8 @@ backend/    API REST e regras de negócio
 frontend/   Interface React, layouts e componentes reutilizáveis
 database/   Migrações, dados fictícios e guia do MySQL
 docs/       Especificação, planejamento, guias e relatórios
+Dockerfile  Imagem de produção da aplicação
+railway.json  Configuração do serviço de aplicação no Railway
 ```
 
 ## Perfis e permissões
@@ -83,7 +85,7 @@ Para conferir a compilação do frontend, execute `npm.cmd run build` no diretó
 
 ## Situação do projeto
 
-O desenvolvimento funcional foi concluído e validado no MySQL local. A hospedagem foi adiada. O versionamento e o envio do código ao GitHub serão realizados pelo autor. Antes de publicar o código, confira os arquivos selecionados e mantenha credenciais, dados reais, PDFs de pacientes e cópias do banco fora do repositório.
+O desenvolvimento funcional foi concluído, validado no MySQL local e versionado no GitHub pelo autor. O projeto foi preparado para publicação no Railway. A configuração do banco de demonstração, o envio desta preparação ao GitHub e o deploy ficam com o autor. [Guia de publicação no Railway](docs/railway.md)
 
 ## Reconhecimento
 

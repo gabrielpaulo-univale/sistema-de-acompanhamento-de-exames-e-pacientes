@@ -4,7 +4,8 @@ const env = require("./env");
 const pool = mysql.createPool({
   ...env.db,
   waitForConnections: true,
-  connectionLimit: 10,
+  // Na hospedagem, mantenha poucas conexões e encerre as ociosas para reduzir consumo.
+  ...(env.producao ? { connectionLimit: 3, maxIdle: 1, idleTimeout: 30_000 } : { connectionLimit: 10 }),
   queueLimit: 0
 });
 

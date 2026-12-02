@@ -15,3 +15,4 @@
 | 2026-12-01 | O desenvolvimento funcional do trabalho está concluído para uso local. O autor fará o versionamento e o envio ao GitHub. A hospedagem foi adiada. O backend fixa a versão corrigida do parser JSON e aceita corpos JSON sem compressão. | R-022 |
 | 2026-12-01 | O repositório da avaliação mantém os módulos ativos, as migrações 005 e 006 e o crédito ao projeto de referência. | R-023 |
 | 2026-12-02 | A identidade visual usa verde-azulado nos temas claro e escuro, com as cores semânticas mantidas nas mensagens e nos status de exames. | R-024 |
+| 2026-12-02 | A hospedagem passa a ser preparada para o Railway gratuito. O Express serve React e API na mesma origem HTTPS. O segundo serviço é um MySQL privado com volume persistente. A carga pública 006 permanece exclusiva do desenvolvimento local. | R-025 |

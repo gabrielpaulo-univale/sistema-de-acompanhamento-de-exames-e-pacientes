@@ -12,6 +12,7 @@ Trabalho individual da Univale desenvolvido para o tema e o esquema MySQL atribu
 | [Login e permissões](modulos/acesso-exames.md) | Autenticação, renovação, perfis e verificação local |
 | [Exames e pacientes](modulos/exames-e-pacientes.md) | Dados, cadastros, exames e anexos |
 | [Banco de dados](../database/README.md) | Migrações 005 e 006 |
+| [Publicação no Railway](railway.md) | Aplicação, MySQL privado e dados de demonstração |
 | [Segurança](seguranca.md) · [Relatórios](relatorios/README.md) | Proteções e histórico da aplicação |
 
 ## Perfis e regras
@@ -44,3 +45,5 @@ Trabalho individual da Univale desenvolvido para o tema e o esquema MySQL atribu
 | `anexos` | Listagem, envio, download e exclusão de PDFs |
 
 O frontend organiza as funcionalidades em `src/features/`, componentes compartilhados em `src/components/ui/` e rotas em `src/routes.jsx`. O backend expõe a API sob `/api`, com regras e acesso ao banco separados por módulo.
+
+Para publicação, um serviço Railway executa Node.js e Express, serve o React compilado e expõe `/api` no mesmo domínio HTTPS. Um segundo serviço hospeda o MySQL com volume persistente e rede privada. Em desenvolvimento, Vite e Express continuam em processos e portas separados.

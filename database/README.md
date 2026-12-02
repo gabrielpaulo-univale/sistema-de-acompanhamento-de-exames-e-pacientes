@@ -50,3 +50,7 @@ GRANT SELECT, INSERT, UPDATE, DELETE ON exames_pacientes.* TO 'exames_app'@'loca
 
 Guarde os valores de `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD` e `DB_NAME` no `backend/.env` local.
 O [roteiro de login](../docs/modulos/acesso-exames.md#teste-local) detalha a configuração e os testes das contas fictícias.
+
+## Banco de demonstração no Railway
+
+Aplique a 005 em um MySQL novo no Railway. Para os dados de demonstração, use uma cópia privada da 006 com senhas temporárias exclusivas e vínculos fictícios. O guia detalha a versão do MySQL, o acesso por túnel e a conta com privilégios restritos da API. [Preparação do banco no Railway](../docs/railway.md#2-preparar-o-banco-exclusivo-da-demonstração)

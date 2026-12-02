@@ -15,6 +15,8 @@ O navegador guarda o JWT em memória e recebe um refresh token por cookie `HttpO
 
 O React protege `/` e as rotas de Administração, incluindo os [cadastros de pacientes e tipos de exames](exames-e-pacientes.md#cadastros-administrativos). O menu mostra Administração apenas ao administrador e direciona quem tem senha temporária para `/trocar-senha`.
 
+Em produção, o navegador usa `/api` na mesma origem HTTPS. O cookie de renovação tem `Secure` e `SameSite=Lax`. Gere um segredo JWT exclusivo e use contas novas de demonstração com credenciais diferentes. [Configuração e teste no Railway](../railway.md)
+
 ## Teste local
 
 1. Mantenha o MySQL em execução. Use o banco `exames_pacientes` já validado. Se ainda precisar criar a conta MySQL da API, use os comandos e as permissões do [guia do banco](../../database/README.md#aplicar-localmente-o-banco-de-exames).

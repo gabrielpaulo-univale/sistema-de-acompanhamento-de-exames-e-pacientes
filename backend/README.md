@@ -2,6 +2,8 @@
 
 API REST em Node.js e Express com MySQL. Execute a instalação e configure o `.env` conforme o [README principal](../README.md#backend). O banco `exames_pacientes` usa o esquema da migração 005 e a carga fictícia opcional da 006. [Guia do banco](../database/README.md)
 
+Em produção, o Express serve `frontend/dist` no mesmo domínio da API. A imagem do Railway compila o frontend com `VITE_API_URL=/api` e inicia o servidor na porta `PORT`. [Guia de publicação no Railway](../docs/railway.md)
+
 ## Estrutura
 
 ```text

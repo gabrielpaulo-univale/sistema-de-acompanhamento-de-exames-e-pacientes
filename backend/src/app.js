@@ -1,3 +1,4 @@
+const path = require("node:path");
 const express = require("express");
 const cors = require("cors");
 const helmet = require("helmet");
@@ -19,8 +20,8 @@ if (env.trustProxy) app.set("trust proxy", env.trustProxy);
 
 // Cabeçalhos de segurança (esconde "X-Powered-By: Express", impede a API de ser aberta dentro de iframe, etc.).
 app.use(helmet());
-// Só o frontend pode chamar a API pelo navegador, e com cookie (credentials) para a sessão.
-app.use(cors({ origin: env.frontendUrl, credentials: true }));
+// O Vite usa uma origem separada no desenvolvimento. Em produção a API e o site têm a mesma origem.
+if (!env.producao) app.use(cors({ origin: env.frontendUrl, credentials: true }));
 // O upload de PDF tem um limite próprio e não usa o parser JSON.
 app.use(express.json({ limit: "100kb", inflate: false }));
 app.use(cookieParser());
@@ -37,6 +38,20 @@ admin.use("/exames", examesRoutes.admin);
 app.use("/api/admin", autenticar, exigirSenhaTrocada, exigirPerfil(PERFIS.ADMIN), admin);
 app.use("/api/meus-exames", autenticar, exigirSenhaTrocada, exigirPerfil(PERFIS.USUARIO), anexosRoutes.meusExames, examesRoutes.meusExames);
 app.use("/api/anexos", autenticar, exigirSenhaTrocada, exigirPerfil(PERFIS.ADMIN, PERFIS.USUARIO), anexosRoutes.arquivos);
+
+if (env.producao) {
+  const dist = path.resolve(__dirname, "../../frontend/dist");
+  app.use("/api", rotaNaoEncontrada);
+  app.use(express.static(dist, { index: false, redirect: false }));
+  app.get("*", (req, res, next) => {
+    // O React Router interpreta os caminhos do site. Arquivos ausentes continuam retornando 404.
+    if (path.extname(req.path) || req.accepts(["html", "json"]) !== "html") return next();
+    res.vary("Accept");
+    res.sendFile(path.join(dist, "index.html"), (erro) => {
+      if (erro) next(erro);
+    });
+  });
+}
 
 app.use(rotaNaoEncontrada);
 app.use(errorHandler);

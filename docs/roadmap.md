@@ -1,6 +1,6 @@
 # Roadmap — Sistema de Acompanhamento de Exames e Pacientes
 
-O desenvolvimento funcional foi validado para uso local. O autor fará o versionamento e o envio ao GitHub. A hospedagem está adiada. [Especificação](SPEC.md) · [Relatórios](relatorios/README.md)
+O desenvolvimento funcional foi validado para uso local e versionado no GitHub pelo autor. A preparação para publicação no Railway está concluída. A configuração do Railway e o deploy ficam com o autor. [Especificação](SPEC.md) · [Guia Railway](railway.md) · [Relatórios](relatorios/README.md)
 
 ## Avaliação individual
 
@@ -12,5 +12,5 @@ O desenvolvimento funcional foi validado para uso local. O autor fará o version
 | Avaliação 4 | Exames e consulta individual | Validada localmente pelo dono em 2026-12-01 | [R-018](relatorios/R-018_2026-12-01_exames-e-consulta-individual.md) |
 | Avaliação 5 | Anexos e revisão da interface | Validada localmente pelo dono em 2026-12-01 | [R-019](relatorios/R-019_2026-12-01_anexos-pdf-e-revisao-visual.md), [R-021](relatorios/R-021_2026-12-01_cursor-e-validacao-dos-anexos.md) |
 | Ajustes finais | Segurança e documentação para compartilhamento do código | Desenvolvimento funcional concluído e validado no MySQL local pelo autor. Preparação do código concluída em 2026-12-01. | [R-022](relatorios/R-022_2026-12-01_ajustes-finais.md) |
-| Avaliação 6 | GitHub e publicação | Versionamento e envio ao GitHub ficam com o autor. Hospedagem adiada. | [R-022](relatorios/R-022_2026-12-01_ajustes-finais.md) |
+| Avaliação 6 | GitHub e publicação | Código funcional versionado pelo autor. Preparação para Railway concluída. Publicação e validação no ambiente remoto pendentes. | [R-025](relatorios/R-025_2026-12-02_preparacao-railway.md) |
 | Limpeza final | Remoção de arquivos herdados e atualização das referências | Concluída. | [R-023](relatorios/R-023_2026-12-01_limpeza-final.md) |

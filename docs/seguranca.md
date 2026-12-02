@@ -2,7 +2,7 @@
 
 ## Credenciais e uso local
 
-O desenvolvimento funcional foi concluído para uso local. A hospedagem foi adiada. Antes de compartilhar o código, mantenha `backend/.env` e dados reais fora do repositório. Os arquivos `.env.example` do backend e do frontend são modelos públicos.
+Mantenha `backend/.env` e dados reais fora do repositório. Os arquivos `.env.example` do backend e do frontend são modelos públicos. Para o Railway, gere segredos exclusivos e use apenas dados fictícios. [Guia de publicação no Railway](railway.md)
 
 Os valores locais de `JWT_SECRET` e `DB_PASSWORD` que apareceram em arquivos publicáveis devem ser substituídos pelo dono. Para o JWT, gere um novo segredo e coloque-o somente em `backend/.env`. Para o MySQL, troque a senha da conta que usava o valor exposto pelo Workbench ou pela administração do servidor e atualize o `.env` local. Prefira uma conta própria da aplicação, com acesso restrito ao banco de exames. Reinicie o backend e entre novamente com as contas de teste. [Configuração local](../README.md#backend) · [Guia do banco](../database/README.md#aplicar-localmente-o-banco-de-exames)
 
@@ -14,5 +14,7 @@ O backend resolveu `body-parser` para 1.20.9 e passou a recusar JSON compactado 
 - As rotas administrativas exigem o perfil `admin`. Para usuários comuns, as consultas de exames e anexos verificam o vínculo com o paciente.
 - Os PDFs ficam no MySQL. O envio valida tipo, extensão, assinatura e tamanho. O download exige autorização e usa `Cache-Control: private, no-store`.
 - A API valida estruturas de dados com Zod, usa consultas parametrizadas e aplica cabeçalhos com Helmet.
+- A aplicação publicada e a API compartilham a origem HTTPS do Railway. O cookie de renovação é `Secure` com `SameSite=Lax`. A abertura do CORS para o Vite é exclusiva do desenvolvimento.
+- O MySQL publicado fica na rede privada. A API usa uma conta com permissões de leitura e escrita limitadas ao esquema `exames_pacientes`. A imagem de aplicação inclui apenas código, dependências de execução e o build do frontend.
 
 [Login e permissões](modulos/acesso-exames.md) · [Anexos PDF](modulos/exames-e-pacientes.md#anexos-pdf)
